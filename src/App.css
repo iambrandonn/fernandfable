@@ -1,38 +1,118 @@
+.poiret-one-regular {
+  font-family: 'Poiret One', serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cormorant-sc-light {
+  font-family: 'Cormorant SC', serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.cormorant-sc-regular {
+  font-family: 'Cormorant SC', serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.cormorant-sc-medium {
+  font-family: 'Cormorant SC', serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.cormorant-sc-semibold {
+  font-family: 'Cormorant SC', serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.cormorant-sc-bold {
+  font-family: 'Cormorant SC', serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.oranienbaum-regular {
+  font-family: 'Oranienbaum', serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Layout containers */
+.container {
+  width: 100%;
+  padding: 0 var(--spacing-md);
+  margin: 0 auto;
+}
+
+/* Tablet styles */
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 720px;
+  }
+}
+
+/* Desktop styles */
+@media screen and (min-width: 1024px) {
+  .container {
+    max-width: 960px;
+  }
+}
+
+/* Large desktop styles */
+@media screen and (min-width: 1440px) {
+  .container {
+    max-width: 1320px;
+  }
+}
+
 .App {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+/* Button styles */
+.button,
+button[type='submit'],
+input[type='button'] {
+  background-color: var(--header-footer-background);
+  color: var(--text-color);
+  border: none;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-size: 1.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+  text-decoration: none;
+  display: inline-block;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.button:hover,
+button[type='submit']:hover,
+input[type='button']:hover {
+  opacity: 0.9;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.button:disabled,
+button[type='submit']:disabled,
+input[type='button']:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Page title styles */
+h1 {
+  font-size: 3.2rem;
+  margin-bottom: var(--spacing-md);
+  font-weight: 600;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+h2 {
+  font-size: 2.4rem;
+  margin-bottom: var(--spacing-sm);
+  font-weight: 500;
 }

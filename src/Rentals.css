@@ -1,0 +1,32 @@
+.rentals-section .container {
+  padding: 12px;
+}
+
+/* Grid layouts */
+.rentals-grid {
+  display: grid;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) 0;
+}
+
+/* Card styles */
+.rental-item {
+  padding: var(--spacing-md);
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+  background-color: rgb(0, 0, 0, 0.2)
+}
+
+/* Tablet styles */
+@media screen and (min-width: 768px) {
+  .rentals-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop styles */
+@media screen and (min-width: 1024px) {
+  .rentals-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

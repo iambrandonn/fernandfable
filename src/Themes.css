@@ -1,0 +1,48 @@
+.themes-gallery .container {
+  padding: 12px;
+}
+
+/* Grid layouts */
+.themes-grid {
+  display: grid;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) 0;
+}
+
+/* Card styles */
+.theme-card {
+  padding: var(--spacing-md);
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+}
+
+/* Tablet styles */
+@media screen and (min-width: 768px) {
+  .themes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop styles */
+@media screen and (min-width: 1024px) {
+  .themes-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Custom colors note */
+.custom-colors-note {
+  text-align: center;
+  font-size: 2rem;
+  margin-top: var(--spacing-lg);
+  padding: var(--spacing-md);
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+.custom-colors-note a {
+  color: var(--header-footer-color);
+  text-decoration: underline;
+  font-weight: bold;
+}

@@ -1,0 +1,41 @@
+.pricing-hero .container {
+  padding: 12px;
+}
+
+/* Grid layouts */
+.pricing-grid {
+  display: grid;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md) 0;
+}
+
+/* Card styles */
+.pricing-card {
+  padding: var(--spacing-md);
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+}
+
+.pricing-card .price {
+  font-size: 2.4rem;
+  font-weight: bold;
+  margin: var(--spacing-sm) 0;
+}
+
+.features {
+  margin-left: 15px;
+}
+
+/* Tablet styles */
+@media screen and (min-width: 768px) {
+  .pricing-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop styles */
+@media screen and (min-width: 1024px) {
+  .pricing-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

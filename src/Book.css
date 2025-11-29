@@ -1,0 +1,52 @@
+.booking-section .container {
+  padding: 12px;
+}
+
+.form-group {
+  margin-bottom: var(--spacing-md);
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: var(--spacing-xs);
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: var(--spacing-sm);
+  border: 1px solid var(--secondary-color);
+  border-radius: 4px;
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid black;
+}
+
+.datePicker,
+.location,
+.fullName,
+.phoneNumber,
+.email {
+  display: block;
+  margin-top: 12px;
+  padding: 4px;
+}
+
+.location,
+.fullName,
+.phoneNumber,
+.email {
+  width: 100%;
+  max-width: 600px;
+}
+
+button[type='submit'] {
+  margin-top: 16px;
+}
+
+.confirmation {
+  margin-top: 12px;
+}
